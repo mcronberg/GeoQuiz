@@ -286,7 +286,7 @@ footer {
   color: #406359;
   font-size: .75rem;
 }
-.build-info { display: flex; gap: 10px; }
+.build-info { display: flex; flex-wrap: wrap; gap: 4px 10px; }
 a { color: inherit; }
 
 @media (max-width: 680px) {
