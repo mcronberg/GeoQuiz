@@ -1,0 +1,35 @@
+{
+  "title": "Have omkring Danmark",
+  "instruction": "Tryk på den blå prik, hvor du tror farvandet ligger.",
+  "markerColor": "blue",
+  "mapName": "Danmarkskort",
+  "mapFile": "danmark.svg",
+  "viewBox": [
+    0,
+    18,
+    720,
+    576
+  ],
+  "places": [
+    {
+      "name": "Kattegat",
+      "longitude": 11.6,
+      "latitude": 56.9
+    },
+    {
+      "name": "Nordsøen",
+      "longitude": 7.98,
+      "latitude": 56.65
+    },
+    {
+      "name": "Østersøen",
+      "longitude": 13.25,
+      "latitude": 55.05
+    },
+    {
+      "name": "Skagerrak",
+      "longitude": 9.25,
+      "latitude": 57.65
+    }
+  ]
+}

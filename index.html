@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GeoQuiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="quiz.js"></script>
+  </head>
+  <body>
+    <main class="quiz-window">
+      <header class="masthead">
+        <h1 class="brand">GeoQuiz</h1>
+        <fieldset class="set-picker" id="quiz-set" aria-label="Quizsæt" disabled></fieldset>
+      </header>
+
+      <div class="status-panel" id="status-panel">
+        <p id="load-status" role="status">Henter quizsæt…</p>
+        <button type="button" class="next" id="retry" hidden>Prøv igen</button>
+      </div>
+
+      <section class="game" id="game" aria-label="Kortquiz" hidden>
+        <div class="prompt">
+          <p class="progress" id="progress"></p>
+          <h2 id="question" tabindex="-1"></h2>
+          <p id="instruction"></p>
+        </div>
+
+        <div class="map-panel">
+          <div class="map" id="map" role="group">
+            <img alt="" width="720" height="576" draggable="false">
+            <span class="north" aria-hidden="true">↑ N</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <p class="feedback" id="feedback" role="status"></p>
+          <div class="actions">
+            <p class="score" id="score"></p>
+            <button type="button" class="next" id="next" hidden>Næste</button>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="build-info">
+          <span>(c) M Cronberg</span>
+          <span id="version"></span>
+        </div>
+        <span>Kortdata fra <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></span>
+      </footer>
+    </main>
+
+    <dialog class="switch-dialog" id="switch-dialog" aria-labelledby="switch-title" aria-describedby="switch-description">
+      <form method="dialog">
+        <h2 id="switch-title">Skift quizsæt?</h2>
+        <p id="switch-description">Din nuværende quiz afbrydes, og din score går tabt.</p>
+        <div class="dialog-actions">
+          <button type="submit" class="next secondary" value="stay" autofocus>Fortsæt quizzen</button>
+          <button type="submit" class="next" value="switch">Skift sæt</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

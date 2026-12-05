@@ -1,0 +1,45 @@
+{
+  "title": "Byer på Bornholm",
+  "instruction": "Tryk på den røde prik, hvor du tror byen ligger.",
+  "markerColor": "red",
+  "mapName": "Bornholmskort",
+  "mapFile": "bornholm.svg",
+  "viewBox": [
+    625,
+    436,
+    85,
+    68
+  ],
+  "places": [
+    {
+      "name": "Gudhjem",
+      "longitude": 14.968,
+      "latitude": 55.211
+    },
+    {
+      "name": "Rønne",
+      "longitude": 14.7066,
+      "latitude": 55.1009
+    },
+    {
+      "name": "Nexø",
+      "longitude": 15.13,
+      "latitude": 55.06
+    },
+    {
+      "name": "Allinge",
+      "longitude": 14.801,
+      "latitude": 55.276
+    },
+    {
+      "name": "Aakirkeby",
+      "longitude": 14.919,
+      "latitude": 55.071
+    },
+    {
+      "name": "Svaneke",
+      "longitude": 15.143,
+      "latitude": 55.135
+    }
+  ]
+}

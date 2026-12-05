@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "sets": [
+    { "label": "Større byer", "file": "danmark.json" },
+    { "label": "Bornholm", "file": "bornholm.json" },
+    { "label": "Have omkring Danmark", "file": "have-og-soeer.json" }
+  ]
+}

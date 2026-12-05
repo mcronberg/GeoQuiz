@@ -1,0 +1,319 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #183c36;
+  background: #f7f5eb;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body { margin: 0; }
+
+.quiz-window {
+  width: min(1120px, calc(100% - 32px));
+  margin: 12px auto;
+  overflow: hidden;
+  border: 1px solid #c5d0c0;
+  border-radius: 16px;
+  background: #fffdf6;
+}
+
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px clamp(12px, 2vw, 22px);
+  border-bottom: 1px solid #c5d0c0;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -.025em;
+}
+
+h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(1.7rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -.045em;
+}
+
+.set-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  min-width: 0;
+  margin: 0;
+  padding: 3px;
+  border: 0;
+  border-radius: 12px;
+  background: #e6eee5;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.set-picker:empty { display: none; }
+
+.set-picker label { position: relative; }
+
+.set-picker input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.set-picker label span {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 9px;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.set-picker label:hover span { background: #d6e5d8; }
+.set-picker input:checked + span { background: #183c36; color: #fffdf6; }
+.set-picker input:focus-visible + span {
+  outline: 2px solid #205f85;
+  outline-offset: -2px;
+}
+
+.status-panel {
+  padding: 16px clamp(12px, 2vw, 22px);
+}
+.status-panel p { margin: 0; }
+.status-panel button { margin-top: 12px; }
+
+.game {
+  display: grid;
+  grid-template:
+    "prompt map" 1fr
+    "controls map" auto
+    / minmax(240px, 1fr) minmax(0, 2.3fr);
+}
+
+.prompt {
+  grid-area: prompt;
+  align-self: start;
+  padding: clamp(16px, 2.4vw, 28px);
+}
+
+.progress {
+  margin: 0 0 .4rem;
+  color: #406359;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+#instruction {
+  margin: .55rem 0 0;
+  font-size: .95rem;
+  line-height: 1.4;
+}
+
+.map-panel {
+  grid-area: map;
+  display: grid;
+  align-items: center;
+  min-width: 0;
+  background: #d7ebe5;
+  border-left: 1px solid #c5d0c0;
+}
+
+.map {
+  position: relative;
+  --pin-color: #bc3836;
+}
+
+.map[data-marker-color="blue"] {
+  --pin-color: #28678d;
+}
+
+.map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.north {
+  position: absolute;
+  top: 5%;
+  right: 4%;
+  color: #3a6157;
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.pin {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: clamp(27px, 5vw, 44px);
+  height: clamp(27px, 5vw, 44px);
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pin::before {
+  box-sizing: border-box;
+  width: clamp(10px, 1.7vw, 16px);
+  aspect-ratio: 1;
+  border: 2px solid #fffdf6;
+  border-radius: 50%;
+  background: var(--pin-color);
+  box-shadow: 0 1px 5px #163b345c;
+  content: "";
+}
+
+.pin:hover:not([aria-disabled="true"])::before { transform: scale(1.2); }
+.pin[aria-disabled="true"] { cursor: default; }
+.pin.is-correct::before { background: #17684d; }
+.pin.is-wrong::before { background: #562b32; }
+.pin.is-muted::before { opacity: .38; }
+.pin.is-correct, .pin.is-wrong { z-index: 2; }
+
+.pin-label {
+  position: absolute;
+  bottom: calc(50% + 13px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: #163d34;
+  color: white;
+  font-size: .8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.pin-label.near-left {
+  left: 3px;
+  transform: none;
+}
+
+.controls {
+  grid-area: controls;
+  min-width: 0;
+  padding: 0 clamp(16px, 2.4vw, 28px) clamp(12px, 2vw, 20px);
+}
+
+.feedback { margin: 0 0 12px; line-height: 1.5; }
+.feedback:empty { display: none; }
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+}
+
+.score { margin: 0; font-size: .9rem; font-weight: 700; }
+
+.next {
+  min-height: 44px;
+  padding: 8px 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #183c36;
+  color: #fffdf6;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.next:hover { background: #2e594d; }
+
+.switch-dialog {
+  width: min(390px, calc(100% - 24px));
+  padding: clamp(16px, 5vw, 26px);
+  border: 1px solid #c5d0c0;
+  border-radius: 16px;
+  background: #fffdf6;
+  color: #183c36;
+  box-shadow: 0 16px 48px #132f2852;
+}
+
+.switch-dialog::backdrop { background: #132d29a6; }
+.switch-dialog h2 { font-size: 1.8rem; }
+.switch-dialog p { margin: 10px 0 20px; line-height: 1.45; }
+
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.next.secondary {
+  border: 1px solid #b5c5b7;
+  background: #e6eee5;
+  color: #183c36;
+}
+
+.next.secondary:hover { background: #d6e5d8; }
+:focus-visible { outline: 3px solid #205f85; outline-offset: 3px; }
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 8px clamp(12px, 2vw, 22px);
+  border-top: 1px solid #c5d0c0;
+  color: #406359;
+  font-size: .75rem;
+}
+.build-info { display: flex; gap: 10px; }
+a { color: inherit; }
+
+@media (max-width: 680px) {
+  .quiz-window { width: calc(100% - 16px); margin-block: 8px; }
+  .game {
+    grid-template:
+      "prompt" auto
+      "map" auto
+      "controls" auto
+      / minmax(0, 1fr);
+  }
+  .prompt { padding: 10px 12px 12px; }
+  .map-panel {
+    border-left: 0;
+    border-block: 1px solid #c5d0c0;
+  }
+  .controls { padding: 4px 12px; }
+}
+
+@media (max-width: 400px) {
+  .masthead { gap: 5px; padding-inline: 8px; }
+  .set-picker { flex-wrap: nowrap; font-size: .78rem; }
+  .set-picker label span {
+    justify-content: center;
+    padding-inline: 7px;
+    text-align: center;
+    white-space: normal;
+  }
+  .dialog-actions > button { padding-inline: 10px; }
+}
