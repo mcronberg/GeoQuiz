@@ -23,7 +23,7 @@ let activeSet;
 let pendingSet;
 
 async function readJson(file) {
-  const response = await fetch(`sets/${file}`);
+  const response = await fetch(`sets/${file}`, { cache: "no-store" });
   if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
   return response.json();
 }
