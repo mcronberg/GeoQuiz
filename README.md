@@ -1,6 +1,6 @@
 # GeoQuiz
 
-En dansk geografi-quiz, hvor du finder byer og farvande ved at trykke på kortet. Vælg mellem **Større byer**, **Bornholm** og **Have omkring Danmark**.
+En dansk geografi-quiz, hvor du finder byer, øer og farvande ved at trykke på kortet. Brug **Vælg quizsæt** for at finde de landsdækkende og regionale sæt.
 
 [Spil på GitHub Pages](https://mcronberg.github.io/GeoQuiz/) · [Se kildekoden på GitHub](https://github.com/mcronberg/GeoQuiz)
 
@@ -10,4 +10,4 @@ Installer fra Chromes menu på Android eller via **Føj til hjemmeskærm** i Saf
 
 Quizsættene ligger i [`sets/`](sets/). Sætlisten og versionsnummeret ligger i [`sets/index.json`](sets/index.json).
 
-Danmarkskortet bruger [Natural Earth](https://www.naturalearthdata.com/). Bornholms omrids er forenklet fra Klimadatastyrelsens [DAGI-data via Vejdirektoratet](https://kort.vd.dk/server/rest/services/Grunddata/Danmarks_Administrative_Geografiske_Inddelinger/MapServer/7), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Kortene er forenklet og projiceret fra Klimadatastyrelsens [DAGI-data via Vejdirektoratet](https://kort.vd.dk/server/rest/services/Grunddata/Danmarks_Administrative_Geografiske_Inddelinger/MapServer), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Indbyggertallene er fra [Danmarks Statistik, BY3](https://www.statistikbanken.dk/BY3) pr. 1. januar 2026. Bykoordinaterne bygger blandt andet på [GeoNames](https://www.geonames.org/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

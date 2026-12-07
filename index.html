@@ -15,7 +15,10 @@
     <main class="quiz-window">
       <header class="masthead">
         <h1 class="brand">GeoQuiz</h1>
-        <fieldset class="set-picker" id="quiz-set" aria-label="Quizsæt" disabled></fieldset>
+        <button type="button" class="set-picker" id="quiz-set" aria-haspopup="dialog" aria-controls="set-dialog" disabled>
+          <span><small>Vælg quizsæt</small><strong id="active-set"></strong></span>
+          <span class="set-chevron" aria-hidden="true"></span>
+        </button>
       </header>
 
       <div class="status-panel" id="status-panel">
@@ -33,7 +36,12 @@
         <div class="map-panel">
           <div class="map" id="map" role="group">
             <img alt="" width="720" height="576" draggable="false">
-            <span class="north" aria-hidden="true">↑ N</span>
+            <svg class="map-targets" id="map-targets" aria-hidden="true" hidden></svg>
+          </div>
+          <div class="compass" aria-hidden="true">
+            <span class="diagonal">NV</span><strong>N</strong><span class="diagonal">NØ</span>
+            <strong>V</strong><span class="compass-needle"></span><strong>Ø</strong>
+            <span class="diagonal">SV</span><strong>S</strong><span class="diagonal">SØ</span>
           </div>
         </div>
 
@@ -53,9 +61,19 @@
           <a href="https://mcronberg.github.io/GeoQuiz/">GitHub Pages</a>
           <span id="version"></span>
         </div>
-        <span>Kortdata fra <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> og <a href="https://datafordeler.dk/vejledning/brugervilkaar/kds-geografiske-data/">Klimadatastyrelsen (CC BY 4.0)</a></span>
+        <span>Kortdata fra <a href="https://datafordeler.dk/vejledning/brugervilkaar/kds-geografiske-data/">Klimadatastyrelsen (CC BY 4.0)</a></span>
       </footer>
     </main>
+
+    <dialog class="switch-dialog catalog-dialog" id="set-dialog" aria-labelledby="set-title">
+      <header class="catalog-header">
+        <h2 id="set-title">Vælg quizsæt</h2>
+        <form method="dialog">
+          <button type="submit" class="catalog-close" aria-label="Luk quizsæt" autofocus>×</button>
+        </form>
+      </header>
+      <div class="set-options" id="set-options"></div>
+    </dialog>
 
     <dialog class="switch-dialog" id="switch-dialog" aria-labelledby="switch-title" aria-describedby="switch-description">
       <form method="dialog">

@@ -1,0 +1,56 @@
+{
+  "title": "Fjorde og bælter",
+  "instruction": "Tryk på den blå prik, hvor du tror farvandet ligger.",
+  "markerColor": "blue",
+  "mapName": "Danmarkskort",
+  "mapFile": "danmark.svg",
+  "viewBox": [
+    0,
+    18,
+    720,
+    576
+  ],
+  "mapSource": "https://kort.vd.dk/server/rest/services/Grunddata/Danmarks_Administrative_Geografiske_Inddelinger/MapServer/12",
+  "places": [
+    {
+      "name": "Limfjorden",
+      "longitude": 9.19,
+      "latitude": 56.927
+    },
+    {
+      "name": "Roskilde Fjord",
+      "longitude": 12.05,
+      "latitude": 55.827
+    },
+    {
+      "name": "Mariager Fjord",
+      "longitude": 10.06663,
+      "latitude": 56.69416
+    },
+    {
+      "name": "Ringkøbing Fjord",
+      "longitude": 8.25,
+      "latitude": 56
+    },
+    {
+      "name": "Storebælt",
+      "longitude": 10.95516,
+      "latitude": 55.43662
+    },
+    {
+      "name": "Lillebælt",
+      "longitude": 9.75,
+      "latitude": 55.33333
+    },
+    {
+      "name": "Vejle Fjord",
+      "longitude": 9.72,
+      "latitude": 55.683
+    },
+    {
+      "name": "Odense Fjord",
+      "longitude": 10.55897,
+      "latitude": 55.48932
+    }
+  ]
+}

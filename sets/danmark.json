@@ -1,5 +1,5 @@
 {
-  "title": "Større byer",
+  "title": "Større byer i Danmark",
   "instruction": "Tryk på den røde prik, hvor du tror byen ligger.",
   "markerColor": "red",
   "mapName": "Danmarkskort",
@@ -11,17 +11,69 @@
     576
   ],
   "populationAsOf": "2026-01-01",
-  "populationSource": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=54337",
+  "populationSource": "https://www.statistikbanken.dk/BY3",
+  "coordinatesSource": "https://www.geonames.org/",
   "places": [
-    { "name": "København", "longitude": 12.5683, "latitude": 55.6761, "population": 1408575, "populationArea": "Hovedstadsområdet" },
-    { "name": "Aarhus", "longitude": 10.2039, "latitude": 56.1629, "population": 305227 },
-    { "name": "Odense", "longitude": 10.3883, "latitude": 55.4038, "population": 187558 },
-    { "name": "Aalborg", "longitude": 9.9217, "latitude": 57.0488, "population": 122550 },
-    { "name": "Esbjerg", "longitude": 8.4519, "latitude": 55.4765, "population": 71371 },
-    { "name": "Horsens", "longitude": 9.85034, "latitude": 55.86066, "population": 65037 },
-    { "name": "Randers", "longitude": 10.03639, "latitude": 56.4607, "population": 64764 },
-    { "name": "Kolding", "longitude": 9.47216, "latitude": 55.4904, "population": 63664 },
-    { "name": "Vejle", "longitude": 9.5357, "latitude": 55.70927, "population": 62153 },
-    { "name": "Roskilde", "longitude": 12.08035, "latitude": 55.64152, "population": 53897 }
+    {
+      "name": "København",
+      "longitude": 12.5683,
+      "latitude": 55.6761,
+      "population": 1408575,
+      "populationArea": "Hovedstadsområdet"
+    },
+    {
+      "name": "Aarhus",
+      "longitude": 10.2039,
+      "latitude": 56.1629,
+      "population": 305227
+    },
+    {
+      "name": "Odense",
+      "longitude": 10.3883,
+      "latitude": 55.4038,
+      "population": 187558
+    },
+    {
+      "name": "Aalborg",
+      "longitude": 9.9217,
+      "latitude": 57.0488,
+      "population": 122550
+    },
+    {
+      "name": "Esbjerg",
+      "longitude": 8.4519,
+      "latitude": 55.4765,
+      "population": 71371
+    },
+    {
+      "name": "Horsens",
+      "longitude": 9.85034,
+      "latitude": 55.86066,
+      "population": 65037
+    },
+    {
+      "name": "Randers",
+      "longitude": 10.03639,
+      "latitude": 56.4607,
+      "population": 64764
+    },
+    {
+      "name": "Kolding",
+      "longitude": 9.47216,
+      "latitude": 55.4904,
+      "population": 63664
+    },
+    {
+      "name": "Vejle",
+      "longitude": 9.5357,
+      "latitude": 55.70927,
+      "population": 62153
+    },
+    {
+      "name": "Roskilde",
+      "longitude": 12.08035,
+      "latitude": 55.64152,
+      "population": 53897
+    }
   ]
 }

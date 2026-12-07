@@ -1,0 +1,78 @@
+{
+  "title": "Jylland",
+  "instruction": "Tryk på den røde prik, hvor du tror byen ligger.",
+  "markerColor": "red",
+  "mapName": "Kort over Jylland",
+  "mapFile": "jylland.svg",
+  "viewBox": [
+    -40,
+    24,
+    445,
+    525
+  ],
+  "populationAsOf": "2026-01-01",
+  "populationSource": "https://www.statistikbanken.dk/BY3",
+  "coordinatesSource": "https://www.geonames.org/",
+  "places": [
+    {
+      "name": "Aarhus",
+      "longitude": 10.2039,
+      "latitude": 56.1629,
+      "population": 305227
+    },
+    {
+      "name": "Aalborg",
+      "longitude": 9.9217,
+      "latitude": 57.0488,
+      "population": 122550
+    },
+    {
+      "name": "Esbjerg",
+      "longitude": 8.4519,
+      "latitude": 55.4765,
+      "population": 71371
+    },
+    {
+      "name": "Horsens",
+      "longitude": 9.85034,
+      "latitude": 55.86066,
+      "population": 65037
+    },
+    {
+      "name": "Randers",
+      "longitude": 10.03639,
+      "latitude": 56.4607,
+      "population": 64764
+    },
+    {
+      "name": "Kolding",
+      "longitude": 9.47216,
+      "latitude": 55.4904,
+      "population": 63664
+    },
+    {
+      "name": "Vejle",
+      "longitude": 9.5357,
+      "latitude": 55.70927,
+      "population": 62153
+    },
+    {
+      "name": "Silkeborg",
+      "longitude": 9.54508,
+      "latitude": 56.1697,
+      "population": 53058
+    },
+    {
+      "name": "Herning",
+      "longitude": 8.97662,
+      "latitude": 56.13615,
+      "population": 52264
+    },
+    {
+      "name": "Viborg",
+      "longitude": 9.40201,
+      "latitude": 56.45319,
+      "population": 44021
+    }
+  ]
+}

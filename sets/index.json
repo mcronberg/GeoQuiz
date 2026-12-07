@@ -1,8 +1,14 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "sets": [
-    { "label": "Større byer", "file": "danmark.json" },
-    { "label": "Bornholm", "file": "bornholm.json" },
-    { "label": "Have omkring Danmark", "file": "have-og-soeer.json" }
+    { "group": "Byer", "label": "Større byer i Danmark", "file": "danmark.json" },
+    { "group": "Byer", "label": "Større og mindre byer i Danmark", "file": "danmark-20.json" },
+    { "group": "Byer", "label": "Fyn", "file": "fyn.json" },
+    { "group": "Byer", "label": "Sjælland", "file": "sjaelland.json" },
+    { "group": "Byer", "label": "Jylland", "file": "jylland.json" },
+    { "group": "Byer", "label": "Bornholm", "file": "bornholm.json" },
+    { "group": "Øer", "label": "Danske øer", "file": "danske-oeer.json" },
+    { "group": "Farvande", "label": "Have omkring Danmark", "file": "have-og-soeer.json" },
+    { "group": "Farvande", "label": "Fjorde og bælter", "file": "fjorde-og-baelter.json" }
   ]
 }

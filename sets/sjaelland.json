@@ -1,0 +1,79 @@
+{
+  "title": "Sjælland",
+  "instruction": "Tryk på den røde prik, hvor du tror byen ligger.",
+  "markerColor": "red",
+  "mapName": "Kort over Sjælland",
+  "mapFile": "sjaelland.svg",
+  "viewBox": [
+    273,
+    290,
+    250,
+    233
+  ],
+  "populationAsOf": "2026-01-01",
+  "populationSource": "https://www.statistikbanken.dk/BY3",
+  "coordinatesSource": "https://www.geonames.org/",
+  "places": [
+    {
+      "name": "København",
+      "longitude": 12.5683,
+      "latitude": 55.6761,
+      "population": 1408575,
+      "populationArea": "Hovedstadsområdet"
+    },
+    {
+      "name": "Roskilde",
+      "longitude": 12.08035,
+      "latitude": 55.64152,
+      "population": 53897
+    },
+    {
+      "name": "Hørsholm",
+      "longitude": 12.50111,
+      "latitude": 55.88098,
+      "population": 48797
+    },
+    {
+      "name": "Helsingør",
+      "longitude": 12.6136,
+      "latitude": 56.03606,
+      "population": 48450
+    },
+    {
+      "name": "Næstved",
+      "longitude": 11.76092,
+      "latitude": 55.22992,
+      "population": 45522
+    },
+    {
+      "name": "Køge",
+      "longitude": 12.18214,
+      "latitude": 55.45802,
+      "population": 38840
+    },
+    {
+      "name": "Taastrup",
+      "longitude": 12.3016,
+      "latitude": 55.65006,
+      "population": 38328
+    },
+    {
+      "name": "Hillerød",
+      "longitude": 12.30081,
+      "latitude": 55.92791,
+      "population": 36873
+    },
+    {
+      "name": "Slagelse",
+      "longitude": 11.35459,
+      "latitude": 55.40276,
+      "population": 36140
+    },
+    {
+      "name": "Holbæk",
+      "longitude": 11.71279,
+      "latitude": 55.7175,
+      "population": 31112
+    }
+  ]
+}

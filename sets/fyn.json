@@ -1,0 +1,78 @@
+{
+  "title": "Fyn",
+  "instruction": "Tryk på den røde prik, hvor du tror byen ligger.",
+  "markerColor": "red",
+  "mapName": "Kort over Fyn",
+  "mapFile": "fyn.svg",
+  "viewBox": [
+    162,
+    374,
+    158,
+    137
+  ],
+  "populationAsOf": "2026-01-01",
+  "populationSource": "https://www.statistikbanken.dk/BY3",
+  "coordinatesSource": "https://www.geonames.org/",
+  "places": [
+    {
+      "name": "Odense",
+      "longitude": 10.3883,
+      "latitude": 55.4038,
+      "population": 187558
+    },
+    {
+      "name": "Svendborg",
+      "longitude": 10.60677,
+      "latitude": 55.05982,
+      "population": 27593
+    },
+    {
+      "name": "Nyborg",
+      "longitude": 10.78964,
+      "latitude": 55.31274,
+      "population": 17930
+    },
+    {
+      "name": "Middelfart",
+      "longitude": 9.73054,
+      "latitude": 55.50591,
+      "population": 16958
+    },
+    {
+      "name": "Ringe",
+      "longitude": 10.4786,
+      "latitude": 55.23828,
+      "population": 6852
+    },
+    {
+      "name": "Faaborg",
+      "longitude": 10.24226,
+      "latitude": 55.0951,
+      "population": 6822
+    },
+    {
+      "name": "Kerteminde",
+      "longitude": 10.65769,
+      "latitude": 55.44903,
+      "population": 6150
+    },
+    {
+      "name": "Bellinge",
+      "longitude": 10.32045,
+      "latitude": 55.33535,
+      "population": 5881
+    },
+    {
+      "name": "Assens",
+      "longitude": 9.90081,
+      "latitude": 55.27023,
+      "population": 5817
+    },
+    {
+      "name": "Strib",
+      "longitude": 9.76748,
+      "latitude": 55.54021,
+      "population": 5285
+    }
+  ]
+}

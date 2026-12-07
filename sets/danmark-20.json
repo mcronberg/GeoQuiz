@@ -1,0 +1,139 @@
+{
+  "title": "Større og mindre byer i Danmark",
+  "instruction": "Tryk på den røde prik, hvor du tror byen ligger.",
+  "markerColor": "red",
+  "mapName": "Danmarkskort",
+  "mapFile": "danmark.svg",
+  "viewBox": [
+    0,
+    18,
+    720,
+    576
+  ],
+  "populationAsOf": "2026-01-01",
+  "populationSource": "https://www.statistikbanken.dk/BY3",
+  "coordinatesSource": "https://www.geonames.org/",
+  "places": [
+    {
+      "name": "København",
+      "longitude": 12.5683,
+      "latitude": 55.6761,
+      "population": 1408575,
+      "populationArea": "Hovedstadsområdet"
+    },
+    {
+      "name": "Aarhus",
+      "longitude": 10.2039,
+      "latitude": 56.1629,
+      "population": 305227
+    },
+    {
+      "name": "Odense",
+      "longitude": 10.3883,
+      "latitude": 55.4038,
+      "population": 187558
+    },
+    {
+      "name": "Aalborg",
+      "longitude": 9.9217,
+      "latitude": 57.0488,
+      "population": 122550
+    },
+    {
+      "name": "Esbjerg",
+      "longitude": 8.4519,
+      "latitude": 55.4765,
+      "population": 71371
+    },
+    {
+      "name": "Horsens",
+      "longitude": 9.85034,
+      "latitude": 55.86066,
+      "population": 65037
+    },
+    {
+      "name": "Randers",
+      "longitude": 10.03639,
+      "latitude": 56.4607,
+      "population": 64764
+    },
+    {
+      "name": "Kolding",
+      "longitude": 9.47216,
+      "latitude": 55.4904,
+      "population": 63664
+    },
+    {
+      "name": "Vejle",
+      "longitude": 9.5357,
+      "latitude": 55.70927,
+      "population": 62153
+    },
+    {
+      "name": "Roskilde",
+      "longitude": 12.08035,
+      "latitude": 55.64152,
+      "population": 53897
+    },
+    {
+      "name": "Silkeborg",
+      "longitude": 9.54508,
+      "latitude": 56.1697,
+      "population": 53058
+    },
+    {
+      "name": "Herning",
+      "longitude": 8.97662,
+      "latitude": 56.13615,
+      "population": 52264
+    },
+    {
+      "name": "Hørsholm",
+      "longitude": 12.50111,
+      "latitude": 55.88098,
+      "population": 48797
+    },
+    {
+      "name": "Helsingør",
+      "longitude": 12.6136,
+      "latitude": 56.03606,
+      "population": 48450
+    },
+    {
+      "name": "Næstved",
+      "longitude": 11.76092,
+      "latitude": 55.22992,
+      "population": 45522
+    },
+    {
+      "name": "Viborg",
+      "longitude": 9.40201,
+      "latitude": 56.45319,
+      "population": 44021
+    },
+    {
+      "name": "Fredericia",
+      "longitude": 9.75257,
+      "latitude": 55.56568,
+      "population": 41761
+    },
+    {
+      "name": "Køge",
+      "longitude": 12.18214,
+      "latitude": 55.45802,
+      "population": 38840
+    },
+    {
+      "name": "Taastrup",
+      "longitude": 12.3016,
+      "latitude": 55.65006,
+      "population": 38328
+    },
+    {
+      "name": "Holstebro",
+      "longitude": 8.61607,
+      "latitude": 56.36009,
+      "population": 37533
+    }
+  ]
+}
