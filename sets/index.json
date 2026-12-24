@@ -8,6 +8,7 @@
     { "group": "Byer", "label": "Jylland", "file": "jylland.json" },
     { "group": "Byer", "label": "Bornholm", "file": "bornholm.json" },
     { "group": "Øer", "label": "Danske øer", "file": "danske-oeer.json" },
+    { "group": "Øer", "label": "Mindre danske øer", "file": "smaa-oeer.json" },
     { "group": "Farvande", "label": "Have omkring Danmark", "file": "have-og-soeer.json" },
     { "group": "Farvande", "label": "Fjorde og bælter", "file": "fjorde-og-baelter.json" }
   ]
